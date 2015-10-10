@@ -2,7 +2,7 @@ Your content files are stored in the `evn_site/_pages/` folder.
 
 They contains the site content and the directory structure that represents your site.
 
-You can define folders and subfolders (containing at least an index.html or an index.php file) or only files. The files must be .php or .html file. You can use [template vars](TemplateVars.md) to set values to variables to be used in the template files.
+You can define folders and subfolders (containing at least an index.html or an index.php file) or only files. The files must be .php or .html file. You can use [template vars](TemplateVars) to set values to variables to be used in the template files.
 
 The requested url structure is reflected to the directories structure of your content files, as described below, searching in order for a .php file, a .html or a subdir (first for an index.php, then for index.html).
 

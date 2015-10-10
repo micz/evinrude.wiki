@@ -1,5 +1,5 @@
-_Info on writing a plugin [here](PluginsDev.md)._<br />
-Find out which plugins are [shipped](BundledPlugins.md) with the Evinrude package.
+_Info on writing a plugin [here](PluginsDev)._<br />
+Find out which plugins are [shipped](BundledPlugins) with the Evinrude package.
 
 Plugins are stored in `./evn_site/_plugins/`, so a plugin named `sampleplugin` is contained in `./evn_site/_plugins/sampleplugin/`.
 

@@ -1,4 +1,4 @@
-_Info on using a plugin [here](Plugins.md)._
+_Info on using a plugin [here](Plugins)._
 
 Plugins can be a normal plugin or an autoload plugin or both.
 
@@ -6,8 +6,8 @@ Plugins can be a normal plugin or an autoload plugin or both.
 Plugins are stored in `./evn_site/_plugins/`, so a plugin named `sampleplugin` is contained in `./evn_site/_plugins/sampleplugin/`.
   * If needed to autoload, a plugin must have an `_autoload.php` file
   * If needed as a normal plugin, it must have a `main.php` file
-  * _`[`optional`]`_ A configuration file named `_config.php` ([more info...](PluginsConfig.md))
-  * _`[`optional`]`_ An util functions file named `_util.php` ([more info...](PluginsUtil.md))
+  * _`[`optional`]`_ A configuration file named `_config.php` ([more info...](PluginsConfig))
+  * _`[`optional`]`_ An util functions file named `_util.php` ([more info...](PluginsUtil))
 
 ### Normal Plugins
 Normal plugins are activated only when the assigned path is loaded. It's also allowed to call a subpath of the given path.
