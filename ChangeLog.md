@@ -1,5 +1,5 @@
 **`[`work-in-progress`]` Evinrude 1.2**
-  * Using [CodeIgniter Reactor 2.0.2](http://codeigniter.com/news/codeigniter_2.0.2_released/)
+  * Using [CodeIgniter Reactor 2.0.2](http://codeigniter.com/)
   * Minor bugfixes
   * 
 
